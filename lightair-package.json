@@ -1,0 +1,49 @@
+{
+ "id": "io.github.lightair-project.lantern-spring",
+ "name": "Lantern Spring",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A Lunar New Year overlay set in lacquer red and gold: red-envelope alerts, a greeting card with twelve original zodiac emblems, chat on cream paper, recent events, a lantern goal, a countdown, a ticker and socials.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/greeting"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}

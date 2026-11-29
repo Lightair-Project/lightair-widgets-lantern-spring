@@ -1,0 +1,76 @@
+{
+ "showSub": {
+  "type": "checkbox",
+  "label": "Latest subscriber",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Latest follower",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top gift",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": false,
+  "group": "Ticker"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Ticker"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "classic",
+  "options": {
+   "classic": "Classic lacquer",
+   "imperial": "Imperial",
+   "blossom": "Blossom",
+   "custom": "Custom accent"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#f5c04a",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 120,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Gentle mode (reduce motion)",
+  "value": false,
+  "group": "Look"
+ }
+}

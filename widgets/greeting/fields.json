@@ -1,0 +1,92 @@
+{
+ "animal": {
+  "type": "dropdown",
+  "label": "Zodiac animal",
+  "value": "goat",
+  "options": {
+   "rat": "Rat",
+   "ox": "Ox",
+   "tiger": "Tiger",
+   "rabbit": "Rabbit",
+   "dragon": "Dragon",
+   "snake": "Snake",
+   "horse": "Horse",
+   "goat": "Goat (2027)",
+   "monkey": "Monkey",
+   "rooster": "Rooster",
+   "dog": "Dog",
+   "pig": "Pig"
+  },
+  "group": "Greeting"
+ },
+ "chinese": {
+  "type": "dropdown",
+  "label": "Greeting in Chinese",
+  "value": "新年快乐",
+  "options": {
+   "新年快乐": "新年快乐 (Happy New Year)",
+   "恭喜发财": "恭喜发财 (Wishing you wealth)",
+   "万事如意": "万事如意 (May all go well)",
+   "新春大吉": "新春大吉 (A lucky spring)",
+   "身体健康": "身体健康 (Good health)",
+   "年年有余": "年年有余 (Abundance each year)",
+   "平安顺遂": "平安顺遂 (Safe and smooth)",
+   "恭贺新禧": "恭贺新禧 (Joyful new year)"
+  },
+  "group": "Greeting"
+ },
+ "headline": {
+  "type": "text",
+  "label": "Headline",
+  "value": "Happy Lunar New Year",
+  "group": "Greeting"
+ },
+ "from": {
+  "type": "text",
+  "label": "From",
+  "value": "From Sora and the whole channel",
+  "group": "Greeting"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "classic",
+  "options": {
+   "classic": "Classic lacquer",
+   "imperial": "Imperial",
+   "blossom": "Blossom",
+   "custom": "Custom accent"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#f5c04a",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 120,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Gentle mode (reduce motion)",
+  "value": false,
+  "group": "Look"
+ }
+}

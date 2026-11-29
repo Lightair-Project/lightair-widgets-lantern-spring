@@ -1,0 +1,90 @@
+@font-face{font-family:'Kaushan Script';src:url(fonts/kaushan-script-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Ma Shan Zheng';src:url(fonts/ma-shan-zheng-400-cjk-83568233.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans SC';src:url(fonts/noto-sans-sc-400-cjk-83568233.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans SC';src:url(fonts/noto-sans-sc-500-cjk-83568233.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans SC';src:url(fonts/noto-sans-sc-700-cjk-83568233.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Lantern Spring: lacquer red & gold plates, cream paper slips, brush display & swaying lanterns. */
+.w {
+  position: relative;
+  overflow: hidden;
+  font-family: 'Noto Sans SC', system-ui, sans-serif;
+  color: var(--cream, #fff4dc);
+}
+.br { font-family: 'Kaushan Script', 'Ma Shan Zheng', cursive; font-weight: 400; }
+.cn { font-family: 'Ma Shan Zheng', 'Kaushan Script', cursive; font-weight: 400; }
+.lac {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: var(--pl);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255, 220, 140, .06) 0 2px, transparent 2px 16px),
+    repeating-linear-gradient(-45deg, rgba(255, 220, 140, .06) 0 2px, transparent 2px 16px);
+  box-shadow:
+    inset 0 0 0 2px var(--gold),
+    inset 0 0 0 6px transparent,
+    inset 0 0 0 7px var(--gold-50);
+}
+.paper {
+  position: relative;
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2px var(--gold);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 700;
+  border-radius: 999px;
+}
+.chip.red { background: var(--pls); color: var(--cream); }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.g-fill { fill: var(--gold); }
+.g-stroke { stroke: var(--gold); }
+.in { animation: ls-rise .55s ease-out both; }
+.sway { transform-origin: 50% 0; animation: ls-sway 4s ease-in-out infinite alternate; }
+.glow { animation: ls-glow 3s ease-in-out infinite alternate; }
+@keyframes ls-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes ls-sway {
+  from { transform: rotate(-3deg); }
+  to { transform: rotate(3deg); }
+}
+@keyframes ls-glow {
+  from { filter: drop-shadow(0 0 3px rgba(255, 200, 90, .45)); }
+  to { filter: drop-shadow(0 0 11px rgba(255, 200, 90, .95)); }
+}
+@keyframes ls-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.reduce-motion .in { animation: ls-fade .5s ease both !important; }
+.reduce-motion .sway, .reduce-motion .glow { animation: none !important; filter: none; }
+
+.plate { position: absolute; inset: 0; padding: 16px 28px 14px; display: flex; flex-direction: column; justify-content: space-between; }
+.ttl { font-size: calc(32px * var(--ts)); line-height: 1.2; color: var(--gold); }
+.cells { display: flex; align-items: flex-start; justify-content: center; gap: 10px; }
+.nu { font-size: calc(58px * var(--ts)); font-weight: 700; line-height: 1; text-align: center; min-width: 96px; font-variant-numeric: tabular-nums; }
+.lb { font-size: calc(18px * var(--ts)); font-weight: 500; color: var(--sub); text-align: center; margin-top: 4px; }
+.sp { font-size: calc(46px * var(--ts)); font-weight: 700; color: var(--gold); line-height: 1; padding-top: 4px; }
+.done { font-family: 'Kaushan Script', 'Ma Shan Zheng', cursive; font-size: calc(46px * var(--ts)); color: var(--cream); text-align: center; line-height: 1.1; padding-top: 4px; }
+.w { position: absolute; inset: 0; }
